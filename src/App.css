@@ -1,0 +1,191 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f5ff;
+  color: #1e293b;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+input {
+  display: block;
+  width: 100%;
+  max-width: 450px;
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+h1, h2, h3 {
+  color: #123b78;
+  margin-bottom: 18px;
+}
+
+/* Menu lateral */
+.sidebar {
+  position: fixed;
+  width: 250px;
+  height: 100vh;
+  padding: 25px 20px;
+  background: #123b78;
+  color: white;
+}
+
+.sidebar h2 {
+  color: white;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  text-align: left;
+  background: transparent;
+}
+
+.sidebar button:hover,
+.sidebar button.ativo {
+  background: #2563eb;
+}
+
+/* Conteúdo */
+.conteudo-principal {
+  margin-left: 250px;
+  padding: 30px;
+}
+
+.card,
+.painel,
+.dashboard-card,
+.lista-cadastros,
+.configuracoes {
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 3px 12px #123b7815;
+}
+
+/* Dashboard */
+.dashboard-cards,
+.cards-dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Listas */
+.item-cadastro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.acoes-agendamento {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.botao-excluir {
+  background: #dc2626;
+}
+
+.botao-editar {
+  background: #2563eb;
+}
+
+.botao-cancelar {
+  background: #64748b;
+}
+
+.mensagem-sucesso {
+  color: #15803d;
+  margin: 12px 0;
+}
+
+/* Barra do usuário */
+.barra-usuario {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* Login */
+.tela-acesso {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #123b78, #2563eb);
+}
+
+.cartao-acesso {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 16px;
+  background: white;
+}
+
+.logo-acesso {
+  text-align: center;
+  font-size: 30px;
+}
+
+.descricao-acesso,
+.trocar-modo {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.trocar-modo {
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.erro-acesso {
+  color: #dc2626;
+}
+
+/* Celular */
+@media (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .conteudo-principal {
+    margin-left: 0;
+    padding: 18px;
+  }
+}
